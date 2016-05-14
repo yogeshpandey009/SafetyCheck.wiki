@@ -11,3 +11,8 @@ To Start fuseki Server:
 ```
 ./fuseki-server --update --loc="/Users/yogeshpandey/Documents/safetyCheck/SafetyCheck/data/tdb" /sc
 ```
+
+```
+fuseki-server.bat --update --loc="C:\Git\SafetyCheck\data\tdb" /sc
+```
+
