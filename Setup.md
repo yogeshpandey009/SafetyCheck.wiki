@@ -8,6 +8,6 @@ To enable gzip compression in Tomcat Server:
 
 To Start fuseki Server:
 
-`
+```
 ./fuseki-server --update --loc="/Users/yogeshpandey/Documents/safetyCheck/SafetyCheck/data/tdb" /sc
-`
+```
