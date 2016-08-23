@@ -16,3 +16,7 @@ To Start fuseki Server:
 fuseki-server.bat --update --loc="C:\Git\SafetyCheck\data\tdb" /sc
 ```
 
+Use ngrok in environment where :80 port is not available 
+```
+./ngrok http 8181
+```
